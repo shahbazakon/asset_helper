@@ -1,0 +1,13 @@
+include: package:lints/recommended.yaml
+
+formatter:
+  page_width: 110
+
+analyzer:
+  exclude:
+    - example/**
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - avoid_print

@@ -1,0 +1,10 @@
+.dart_tool/
+build/
+.idea/
+*.iml
+.DS_Store
+example/.dart_tool/
+example/build/
+
+# Packages do not commit their lock file (the example app keeps its own).
+/pubspec.lock
